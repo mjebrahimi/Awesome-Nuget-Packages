@@ -888,6 +888,12 @@ If you liked this repository or find it useful, please give it a star. Thanks!
 		[![GitHub Stars](https://img.shields.io/github/stars/getsentry/sentry-dotnet?label=Stars&logo=github&cacheSeconds=3600)](https://github.com/getsentry/sentry-dotnet)
 		[![NuGet Downloads](https://img.shields.io/nuget/dt/Sentry?label=Downloads&logo=nuget&cacheSeconds=3600)](https://www.nuget.org/packages/Sentry)
 
+	- [**LogBrew**](https://github.com/LogBrewCo/sdk/tree/main/dotnet/logbrew-dotnet)
+		> .NET SDK for LogBrew error tracking that sends errors, logs, and releases with W3C trace correlation and a Microsoft.Extensions.Logging provider.
+
+		[![GitHub Stars](https://img.shields.io/github/stars/LogBrewCo/sdk?label=Stars&logo=github&cacheSeconds=3600)](https://github.com/LogBrewCo/sdk)
+		[![NuGet Downloads](https://img.shields.io/nuget/dt/LogBrew?label=Downloads&logo=nuget&cacheSeconds=3600)](https://www.nuget.org/packages/LogBrew)
+
 ### Templating
 - Template Engine
 	- [**DotLiquid**](https://github.com/dotliquid/dotliquid)
